@@ -49,7 +49,7 @@ The Solaris extra code repository [OpenCSW][] can be used to install the `python
 packages, and then `pip` can be used to install `pyusb`. Changes needed in `pyusb` have been sent upstream
 in a [pull request][pyusbpr] and will, ideally, already be in the version you install.
 
-The Solaris `libusb' shared object is in a strange place and currently not automatically found
+The Solaris `libusb` shared object is in a strange place and currently not automatically found
 (that may also have been handled in a fix to `pyusb`). If not fixed in `pyusb`, this code can
 load it explicitly, by changing this line:
 
