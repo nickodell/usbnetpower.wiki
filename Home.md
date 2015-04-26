@@ -27,6 +27,8 @@ First, a few notes about the device itself that may affect getting it to work on
     to obtain Prolific's OTPROM writer software and program distinct serial numbers into
     different 8800s, and then edit this code to allow specifying which serial number to connect to.
 
+[pl2303]: http://prolificusa.com/portfolio/pl2303hx-rev-d-usb-to-serial-bridge-controller/
+
 ### Solaris
 
 Solaris has a `usbsprl` driver for Prolific USB-to-serial converters. So, because the vendor and product
@@ -58,3 +60,6 @@ to this:
     bx = usb.backend.libusb0.get_backend(
           find_library=lambda x: "/usr/sfw/lib/libusb.so.1")
     self.dev = usb.core.find(idVendor=0x067b, idProduct=0x2303, backend=bx)
+
+[OpenCSW]: http://www.opencsw.org/
+[pyusbpr]: https://github.com/walac/pyusb/pull/97
